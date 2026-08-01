@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attendance System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>📋 Class Attendance</h1>
+<div class="stats">
+<div class="card"><h2 id="total">41</h2><p>Total Students</p></div>
+<div class="card green"><h2 id="present">0</h2><p>Present</p></div>
+<div class="card red"><h2 id="absent">0</h2><p>Absent</p></div>
+</div>
+<input id="search" placeholder="Search student...">
+</header>
+
+<div id="students"></div>
+
+<div class="buttons">
+<button id="finish">Finish Attendance</button>
+<button id="reset">Reset</button>
+</div>
+
+<div id="summary"></div>
+
+<script src="students.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
